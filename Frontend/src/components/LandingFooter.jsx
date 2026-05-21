@@ -8,9 +8,11 @@ const LandingFooter = () => {
       id="footer"
       className="relative z-10 bg-white dark:bg-[#0a0a0a] border-t border-slate-200 dark:border-gray-800"
     >
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="max-w-7xl mx-auto px-6 pt-8 pb-12">
+
         {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
+
           {/* Brand */}
           <div>
             <div className="flex items-center space-x-2 mb-4">
@@ -19,11 +21,13 @@ const LandingFooter = () => {
                 alt="Ment2Be Logo"
                 className="w-8 h-8 dark:brightness-0 dark:invert"
               />
+
               <span className="text-slate-900 dark:text-white text-lg font-semibold">
                 Ment2Be
               </span>
             </div>
-            <p className="text-slate-600 dark:text-gray-400 text-sm">
+
+            <p className="text-slate-600 dark:text-gray-400 text-sm leading-7">
               Accessible and tailored mentorship experience for everyone.
             </p>
           </div>
@@ -33,21 +37,23 @@ const LandingFooter = () => {
             <h4 className="text-slate-900 dark:text-white font-semibold mb-4">
               Features
             </h4>
-            <ul className="space-y-2">
+
+            <ul className="space-y-3">
               <li>
                 <Link
                   to="/"
                   state={{ fromNavbar: true }}
-                  className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors text-sm"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
                 >
                   Dashboard
                 </Link>
               </li>
+
               <li>
                 <Link
                   to="/"
                   state={{ fromNavbar: true }}
-                  className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors text-sm"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
                 >
                   Mentorship
                 </Link>
@@ -60,35 +66,95 @@ const LandingFooter = () => {
             <h4 className="text-slate-900 dark:text-white font-semibold mb-4">
               Solutions
             </h4>
-            <ul className="space-y-2">
+
+            <ul className="space-y-3">
               <li>
                 <Link
                   to="/solutions"
                   state={{ fromNavbar: true }}
-                  className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors text-sm"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
                 >
                   For Students
                 </Link>
               </li>
+
               <li>
                 <Link
                   to="/solutions"
                   state={{ fromNavbar: true }}
-                  className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors text-sm"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
                 >
                   For Mentors
                 </Link>
               </li>
+
               <li>
                 <Link
                   to="/solutions"
                   state={{ fromNavbar: true }}
-                  className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors text-sm"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
                 >
                   For Teams
                 </Link>
               </li>
             </ul>
+          </div>
+
+          {/* Support */}
+          <div>
+            <h4 className="text-slate-900 dark:text-white font-semibold mb-4">
+              Support
+            </h4>
+
+            <ul className="space-y-3">
+              <li>
+                <Link
+                  to="/contact"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
+                >
+                  Contact Us
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  to="/privacy"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  to="/terms"
+                  className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:translate-x-1 text-sm"
+                >
+                  Terms & Conditions
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Newsletter */}
+        <div className="border-t border-slate-200 dark:border-gray-800 pt-8 mb-8">
+          <h4 className="text-slate-900 dark:text-white font-semibold mb-4 text-center">
+            Subscribe to our Newsletter
+          </h4>
+
+          <div className="flex flex-col sm:flex-row justify-center gap-4 max-w-xl mx-auto">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              className="px-4 py-3 rounded-lg bg-slate-100 dark:bg-gray-900 border border-slate-300 dark:border-gray-700 text-black dark:text-white w-full"
+            />
+
+            <button
+              className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg transition-all duration-300"
+            >
+              Subscribe
+            </button>
           </div>
         </div>
 
@@ -99,13 +165,14 @@ const LandingFooter = () => {
           </h4>
 
           <div className="flex justify-center space-x-6">
+
             {/* LinkedIn */}
             <a
               href="https://www.linkedin.com/in/arsh-c246/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors"
+              className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:scale-110"
             >
               <svg
                 className="w-6 h-6"
@@ -123,7 +190,7 @@ const LandingFooter = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white transition-colors"
+              className="text-slate-600 hover:text-blue-500 dark:text-gray-400 dark:hover:text-blue-400 transition-all duration-300 hover:scale-110"
             >
               <svg
                 className="w-6 h-6"
@@ -143,7 +210,21 @@ const LandingFooter = () => {
           </p>
         </div>
       </div>
-    </footer>
+
+      {/* Scroll To Top Button */}
+<button
+  onClick={() =>
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    })
+  }
+  className="fixed bottom-5 right-5 bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+>
+  ↑
+</button>
+
+</footer>
   );
 };
 
